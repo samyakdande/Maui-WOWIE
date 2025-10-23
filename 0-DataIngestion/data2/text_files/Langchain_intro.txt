@@ -1,0 +1,34 @@
+🔹 LangChain – Definition
+
+LangChain is an open-source framework that helps developers build applications powered by large language models (LLMs) — like ChatGPT, Claude, or Gemini — in a more structured and useful way.
+
+It’s especially useful for RAG (Retrieval-Augmented Generation), chatbots, data analysis, and AI agents that can use your own data (documents, PDFs, databases, etc.).
+
+🔹 Main Idea
+
+Normally, an LLM can only use the data it was trained on.
+LangChain allows you to connect the LLM to external sources, such as:
+
+Files (PDF, Word, TXT)
+
+Databases (MySQL, Supabase, etc.)
+
+APIs
+
+Webpages
+
+So the model can retrieve real data and generate more relevant, factual answers — just like a RAG pipeline.
+
+🔹 Key Components of LangChain
+
+Document Loaders → Load your data (PDFs, text files, websites).
+
+Text Splitters → Break large text into smaller, searchable chunks.
+
+Embeddings → Convert text into vector numbers so the model can “understand” meaning.
+
+Vector Store → Store embeddings (like a database for semantic search).
+
+Retriever → Fetch the most relevant chunks of data for a query.
+
+LLM Chain → Combine retrieval + language generation (the “RAG” part).

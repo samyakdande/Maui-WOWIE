@@ -1,0 +1,27 @@
+RAG (Retrieval-Augmented Generation) is an AI framework that combines information retrieval and text generation.
+
+🔹 Definition:
+
+RAG means that before generating an answer, the AI retrieves relevant information (from documents, databases, or the web) and then uses that information to create a more accurate and factual response.
+
+It’s like giving the AI “reference notes” before it answers your question — so it doesn’t rely only on what it already knows.
+
+🔹 Example:
+
+Suppose you ask an AI:
+
+“What are the key points in India’s 2025 budget?”
+
+A normal LLM (like GPT) might not know the exact latest details.
+
+But a RAG system would:
+
+Retrieve documents or articles about the 2025 budget from the web or a local database.
+
+Feed those retrieved documents into the language model.
+
+Generate a summarized answer using that real data.
+
+✅ Final Output Example (RAG-generated):
+
+“The 2025 India budget focuses on renewable energy expansion, MSME tax reforms, and increased education funding according to the Ministry of Finance report published in February 2025.”

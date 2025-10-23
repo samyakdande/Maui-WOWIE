@@ -1,0 +1,4 @@
+uv init 
+uv venv
+.venv/Scripts/Activate
+uv add -r requirements.txt
